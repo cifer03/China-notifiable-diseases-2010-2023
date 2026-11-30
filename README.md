@@ -1,6 +1,6 @@
-# Analysis and figure code for a national time-series and provincial ecological study of 17 notifiable diseases
+# National trends, seasonality, and provincial variation in notifications of 17 infectious diseases in mainland China, 2010–23: an ecological study
 
-Analysis and figure code for a national time-series and provincial ecological study of 17 notifiable diseases. The study compares annual reporting across provinces, national seasonal profiles, and provincial environmental associations across levels of health-service resources.
+Analysis and figure code for an ecological study of 17 notifiable diseases in mainland China (2010–23). The study compares annual reporting across provinces, national seasonal profiles, and provincial environmental associations across levels of health-service resources.
 
 ## Installation
 
