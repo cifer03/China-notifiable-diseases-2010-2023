@@ -124,7 +124,7 @@ def pp(x):
 def fmt(x,l,u):
     return f'{x:.2f} ({l:.2f} to {u:.2f})'
 story.append(phrase('Supplementary appendix','Title'))
-story.append(phrase('Notifiable infectious disease reporting in mainland China, 2010–23'))
+story.append(phrase('National trends, seasonality, and provincial variation in notifications of 17 infectious diseases in mainland China, 2010–23: an ecological study'))
 sections=[
  ('Figure S1. Annual provincial panel coverage','2'),
  ('Figure S2. Provincial changes in measles and dysentery reporting','3'),
