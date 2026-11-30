@@ -43,12 +43,16 @@ def draw_coverage():
     ax.set_xticks(np.arange(-.5,13,1),minor=True);ax.set_yticks(np.arange(-.5,31,1),minor=True)
     ax.grid(which='minor',color='white',lw=.58);ax.tick_params(which='minor',length=0)
     for sp in ax.spines.values():sp.set_visible(False)
-    ax.text(13,1.027,'Included years (n/13)',transform=ax.get_xaxis_transform(),fontsize=8,ha='left',va='bottom')
-    ax.text(13,-.52,'Original',ha='left',va='bottom',fontsize=7)
-    ax.text(15,-.52,'Candidate',ha='left',va='bottom',fontsize=7)
-    for i,k in enumerate(idx):
-        ax.text(13.15,i,str(b.loc[k].sum()),va='center',fontsize=7.5)
-        ax.text(15.15,i,str(c.loc[k].sum()),va='center',fontsize=7.5)
+    totals = fig.add_axes([.73,.16,.20,.70], sharey=ax)
+    totals.set_xlim(0, 1)
+    totals.axis('off')
+    totals.text(.5, 1.045, 'Included years (n/13)', transform=totals.transAxes,
+                fontsize=8, ha='center', va='bottom')
+    for x, title, counts in [(.23, 'Original', b), (.73, 'Candidate', c)]:
+        totals.text(x, 1.007, title, transform=totals.transAxes,
+                    fontsize=7.5, ha='center', va='bottom')
+        for i, k in enumerate(idx):
+            totals.text(x, i, str(counts.loc[k].sum()), va='center', ha='center', fontsize=7.5)
     for y, v, label in [(-.101,b,'Original'),(-.145,c,'Candidate')]:
         ax.text(-.75,y,label,ha='right',va='center',fontsize=8,transform=ax.get_xaxis_transform())
         for j,n in enumerate(v.sum()):
