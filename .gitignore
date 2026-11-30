@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.xlsx
+*.pdf
+*.png
+*.docx
+*.zip
+.DS_Store
