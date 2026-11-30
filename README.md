@@ -1,4 +1,4 @@
-# Notifiable infectious disease reporting in mainland China, 2010–23
+# Analysis and figure code for a national time-series and provincial ecological study of 17 notifiable diseases
 
 Analysis and figure code for a national time-series and provincial ecological study of 17 notifiable diseases. The study compares annual reporting across provinces, national seasonal profiles, and provincial environmental associations across levels of health-service resources.
 
