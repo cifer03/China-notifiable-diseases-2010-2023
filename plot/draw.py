@@ -1,4 +1,4 @@
-"""Western Pacific figure proofs, using the audited notification series."""
+"""Manuscript figures, using the audited notification series."""
 from pathlib import Path
 import sys
 
@@ -156,9 +156,9 @@ def seasonality():
     key.text(.02,.52,'Monthly rate relative to the annual geometric mean (log scale).',fontsize=9)
     key.text(.02,.28,'* Seasonal shape differs between periods (adjusted p < 0.05).',fontsize=9,color=TEAL)
     key.text(.02,.04,'Panel estimates compare peak-to-trough ratios (projected 95% CI).',fontsize=9)
-    save(fig,'Figure_2_seasonal_profiles')
-    pd.DataFrame(rows).to_csv(OUT/'figure2_fitted_values.csv',index=False)
-    amps.to_csv(OUT/'figure2_peak_to_trough.csv')
+    save(fig,'Figure_3_seasonal_profiles')
+    pd.DataFrame(rows).to_csv(OUT/'figure3_fitted_values.csv',index=False)
+    amps.to_csv(OUT/'figure3_peak_to_trough.csv')
 
 
 def resources():
@@ -223,10 +223,10 @@ def resources():
              fontsize=7.8,color=MUTED)
     fig.text(.06,.036,'Panel D uses the same contrast of 6.57 physicians per 10,000 residents. HFRS = haemorrhagic fever with renal syndrome.',
              fontsize=7.8,color=MUTED)
-    effects.to_csv(OUT/'figure3_physician_density.csv',index=False)
+    effects.to_csv(OUT/'figure4_physician_density.csv',index=False)
     pd.DataFrame(rr, columns=['rr_ratio','lower_95','upper_95'],
-                 index=['Pooled 2017–23','Within-province varying slopes 2017–23','Extended window 2011–23']).to_csv(OUT/'figure3_scarlet_fever_check.csv')
-    save(fig,'Figure_3_physician_density')
+                 index=['Pooled 2017–23','Within-province varying slopes 2017–23','Extended window 2011–23']).to_csv(OUT/'figure4_scarlet_fever_check.csv')
+    save(fig,'Figure_4_physician_density')
 
 
 if __name__=='__main__':

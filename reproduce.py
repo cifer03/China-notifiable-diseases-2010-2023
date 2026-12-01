@@ -20,7 +20,8 @@ def main():
         sys.exit("Missing or modified reference inputs:\n" + "\n".join(invalid))
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1")
     subprocess.run([sys.executable, "plot/draw.py"], cwd=ROOT, env=env, check=True)
-    shutil.copyfile(ROOT / "plot/figure2_fitted_values.csv",
+    subprocess.run([sys.executable, "plot/provincial_changes.py"], cwd=ROOT, env=env, check=True)
+    shutil.copyfile(ROOT / "plot/figure3_fitted_values.csv",
                     ROOT / "Appendix/Table_S11_fitted_seasonal_profiles.csv")
     subprocess.run([sys.executable, "make_appendix.py"], cwd=ROOT, env=env, check=True)
 

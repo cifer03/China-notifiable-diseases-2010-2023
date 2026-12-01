@@ -235,7 +235,7 @@ for years in [range(2010,2017),range(2017,2024)]:
 d=pd.read_csv(a/'Table_S11_fitted_seasonal_profiles.csv')
 o=pd.read_csv(a/'Figure_2_observed_2023.csv')
 s11=d.pivot(index='month',columns=['disease','period'],values='seasonal_multiplier')
-heading(sections[12][0],'Selected monthly multipliers for measles and dysentery in figure 2. The accompanying Table S11 CSV reports both fitted periods and observed 2023 values for all 17 diseases. Fitted profiles use weather adjustment. Observed 2023 values are daily average notifications scaled to the annual geometric mean of the 12 monthly daily averages. All profiles have geometric mean one.')
+heading(sections[12][0],'Selected monthly multipliers for measles and dysentery in figure 3. The accompanying Table S11 CSV reports both fitted periods and observed 2023 values for all 17 diseases. Fitted profiles use weather adjustment. Observed 2023 values are daily average notifications scaled to the annual geometric mean of the 12 monthly daily averages. All profiles have geometric mean one.')
 cols=[(ill,per) for ill in ('Measles','Dysentery') for per in ('2017–19','2020–22','Observed, 2023')]
 table(['Month',*[ill+' '+per for ill,per in cols]],[[str(m),*[f'{s11.loc[m,c]:.3f}' for c in cols]] for m in range(1,13)],[60]+[100]*6)
 story.append(PageBreak())
